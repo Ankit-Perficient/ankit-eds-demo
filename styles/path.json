@@ -1,0 +1,7 @@
+{
+  "mappings": [
+    "/content/ankit-eds-demo/:/",
+    "/content/ankit-eds-demo/configuration:/.helix/config.json",
+    "/content/ankit-eds-demo/metadata:/metadata.json"
+  ]
+}
